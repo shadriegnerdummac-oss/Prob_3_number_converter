@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33110.190
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Prob_3_number_converter", "Prob_3_number_converter\Prob_3_number_converter.vbproj", "{565724FF-A20C-4D5E-B6AF-63483E255760}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{565724FF-A20C-4D5E-B6AF-63483E255760}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{565724FF-A20C-4D5E-B6AF-63483E255760}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{565724FF-A20C-4D5E-B6AF-63483E255760}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{565724FF-A20C-4D5E-B6AF-63483E255760}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B9C8BF23-C572-46DD-BB7F-9B7E20FEFE51}
+	EndGlobalSection
+EndGlobal
